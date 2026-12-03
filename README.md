@@ -152,7 +152,6 @@ powerbi/
   EOBacktest.Report/          definition.pbir and report.json (Reserve Trend, Backtest Calibration, SKU Drill)
   data/                       star-schema CSVs for seed 7
 tests/                        policies, lookahead, generator, backtest, pbip, cli
-.github/workflows/ci.yml
 ```
 
 ## License
